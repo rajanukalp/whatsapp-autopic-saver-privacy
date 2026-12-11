@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for WhatsApp AutoPic Saver: local image processing, selected chats, downloads and duplicate records.">
+  <title>Privacy Policy — WhatsApp AutoPic Saver</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff7f0;background:#111111;line-height:1.7}
+    *{box-sizing:border-box}body{margin:0;padding:42px 20px}main{max-width:850px;margin:auto;background:#1c1917;border:1px solid #ffffff24;border-radius:22px;padding:36px}
+    .brand{color:#ffad65;font-size:14px;font-weight:650;letter-spacing:.03em}h1{font-size:clamp(30px,6vw,42px);line-height:1.2;margin:14px 0}h2{font-size:21px;line-height:1.4;margin:30px 0 12px}p,ul{margin:12px 0}li+li{margin-top:7px}.updated{color:#c6bab1;font-size:14px}.summary{padding:17px 20px;border:1px solid #ff7d0c66;border-radius:14px;background:#ff7d0c0e;margin:24px 0}strong{color:#fffaf6}code{font-size:.95em;color:#ffb06b;overflow-wrap:anywhere}footer{border-top:1px solid #ffffff24;padding-top:18px;margin-top:30px;color:#c6bab1;font-size:14px}@media(max-width:600px){body{padding:16px 12px}main{padding:24px 20px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">WhatsApp AutoPic Saver</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: 11 December 2026 · Applies to extension version 1.7.0</p>
+  </header>
+
+  <div class="summary">WhatsApp AutoPic Saver processes photos on your device to save images shared today in chats you choose. The extension does not upload photos or chat information to publisher-operated servers and does not include advertising or analytics services.</div>
+
+  <h2>1. Purpose and user control</h2>
+  <p>The extension saves eligible current-day WhatsApp image messages to your computer and prevents repeat saves of identical image bytes using local SHA-256 fingerprints. You sign into WhatsApp normally; the extension does not have a separate account or sign-in service.</p>
+  <p>You control saving through Start, Pause, chat selection and folder settings. In selected-chats mode, only chats you explicitly add are processed. The original visible-chat mode processes the conversation you manually open while saving is enabled.</p>
+
+  <h2>2. Information processed</h2>
+  <ul>
+    <li><strong>Images and message metadata:</strong> available image bytes, image-message timestamps, message identifiers and media/album information needed to determine eligibility, load media, avoid repeated processing and save files.</li>
+    <li><strong>Selected-chat information:</strong> chat identifiers or their hashed representations and display names used to identify and display selected jobs. Display names or identifiers can contain personal names or phone numbers.</li>
+    <li><strong>WhatsApp tab information:</strong> WhatsApp Web URLs, tab/document identifiers and relevant tab states used to locate and authorize the saving job and manage its automatic-discard preference. The extension does not build a general browsing-history log.</li>
+    <li><strong>Local saving records:</strong> image hashes, processing receipts, file names and sequences, download identifiers/status, counters, errors and interrupted-save recovery records.</li>
+    <li><strong>Preferences and folder access:</strong> appearance, saving/date settings, selected download subfolder and, when you grant direct directory access, a browser-managed folder handle and folder name.</li>
+  </ul>
+  <p>The extension does not collect passwords or authentication cookies, create an address-book database, or analyze image contents to extract health, financial or authentication information. An image you choose to save may itself contain personal or sensitive information.</p>
+  <p>In the original viewer workflow, keyboard, pointer, touch and scroll events may interrupt a scan. Typed characters and mouse-position histories are not logged for analytics.</p>
+
+  <h2>3. Where data is stored</h2>
+  <p>Preferences, successful-save hashes, receipts, counters and recovery records are stored in the extension's local Chrome storage. Current-job information, including selected-chat labels and identifiers, is session-scoped. Direct-folder handles are stored locally in IndexedDB. The extension does not use Chrome Storage Sync for these records.</p>
+  <p>Image bytes are processed locally and written to the destination you choose. Chrome's download history may retain file information and image data URLs containing the saved image bytes. The extension checks matching completed records locally to recover missing duplicate records; it does not upload this history.</p>
+
+  <h2>4. Network access and sharing</h2>
+  <p>Available media is obtained through WhatsApp Web and its existing authenticated media-loading functions. WhatsApp and Chrome continue to operate under their own privacy policies. Those normal network requests are necessary to load images that are not already available locally.</p>
+  <p>The extension has no publisher-operated image-upload endpoint, telemetry service, advertising service or analytics library. It does not sell user data or transfer it to advertisers. User data is used only for the described image-saving and recovery features, not unrelated profiling, creditworthiness or lending decisions.</p>
+  <p>The extension's use of user data adheres to the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+  <h2>5. Retention and deletion</h2>
+  <p>Local hashes, receipts, preferences and saving records remain until you clear the extension's storage or remove the extension. Some successful processing removes temporary recovery records. Selected chats need to be added again after refreshing WhatsApp or restarting Chrome; session information can remain until the browser session ends or the job is replaced or cleared.</p>
+  <p>Removing the extension does not delete downloaded image files or Chrome's download history. You can delete those separately using your computer's file manager and Chrome's download/history controls. Clearing duplicate records can allow previously saved images to be saved again.</p>
+  <p>You can pause saving, remove selected chats, change destinations or revoke folder access through the extension and browser controls. Refreshing the WhatsApp page stops the previous page's selected-chat job.</p>
+
+  <h2>6. Permissions and safeguards</h2>
+  <p><code>storage</code> and <code>unlimitedStorage</code> support local preferences and growing processing/duplicate records. <code>downloads</code> supports saving, completion checks, filename conflict handling and completed-save recovery. Host access is restricted to <code>https://web.whatsapp.com/*</code>.</p>
+  <p>Direct folder access requires a browser folder-picker grant and may require renewal. Local records rely on Chrome and operating-system access protections; the extension does not add a separate encryption layer to downloaded files or local records. Access to WhatsApp remains subject to its normal authentication and media restrictions.</p>
+
+  <h2>7. Contact and support</h2>
+  <p>For privacy questions, contact the publisher through the Support section on the Chrome Web Store listing for <strong>WhatsApp AutoPic Saver</strong>. The publisher is identified on that listing.</p>
+  <p>If you submit a support message, its contents are available to the publisher and support platform to respond to your request. Your locally saved photos and duplicate records are not automatically attached or accessible through that support message.</p>
+
+  <h2>8. Policy changes and this webpage</h2>
+  <p>This policy will be updated when the extension's data practices change. The effective date above identifies this version. This policy page contains no analytics scripts, forms or third-party fonts; its hosting provider may process standard website-request information under its own policies.</p>
+  <footer>WhatsApp AutoPic Saver is an independent extension. It is not affiliated with, endorsed by or sponsored by WhatsApp or Meta.</footer>
+</main>
+</body>
+</html>
